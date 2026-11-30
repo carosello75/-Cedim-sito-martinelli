@@ -15,9 +15,18 @@ $__cedimWaHref = $__cedimWaUrl !== null ? htmlspecialchars($__cedimWaUrl, ENT_QU
             <span class="line-cedim">CEDIM</span>
             Corte Europea dei Diritti del Malato
           </h1>
-          <p class="item-desc">
-            Associazione per la difesa medica e legale dei diritti del malato e delle vittime di malasanità, negligenza medica, trasfusioni infette, diagnosi errata, e altri danni di malpratica medica. Disponiamo di esperti avvocati, medici, psicologi.
+          <p class="item-desc cedim-pro-hero-sub">
+            <strong>Associazione privata</strong> per la tutela medica e legale delle vittime di malasanità: errori medici, diagnosi errate, trasfusioni infette. Avvocati, medici legali e psicologi. Primo contatto senza impegno.
           </p>
+          <div class="cedim-pro-hero-ctas">
+            <a class="cedim-pro-btn cedim-pro-btn--gold" href="<?php echo htmlspecialchars(cedim_phone_tel_attr(), ENT_QUOTES, 'UTF-8'); ?>" data-cedim-cta="call_hero"><i class="fas fa-phone" aria-hidden="true"></i> Chiama <?php echo htmlspecialchars(cedim_phone_display(), ENT_QUOTES, 'UTF-8'); ?></a>
+            <a class="cedim-pro-btn cedim-pro-btn--ghost" href="#ja-form" data-cedim-cta="form_hero">Raccontaci il tuo caso</a>
+          </div>
+          <ul class="cedim-pro-hero-trust">
+            <li>Avvocati, medici e psicologi</li>
+            <li>Via Romeo Romei 27, Roma</li>
+            <li>Lun&ndash;Ven 9:00&ndash;20:30 &middot; Sab 9:00&ndash;13:00</li>
+          </ul>
           <div class="home-hero-cta">
             <?php if ($__cedimWaHref !== ''): ?>
             <a class="btn-cedim-wa" href="<?php echo $__cedimWaHref; ?>" rel="noopener noreferrer" target="_blank"><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
@@ -207,37 +216,25 @@ $__cedimWaHref = $__cedimWaUrl !== null ? htmlspecialchars($__cedimWaUrl, ENT_QU
     </div>
   </div>
 
-  <!-- Statistiche -->
-  <div class="uber-stats style-1">
+  <!-- Come lavoriamo (sostituisce le statistiche non verificabili) -->
+  <div class="uber-stats style-1 cedim-pro-trust">
     <div class="container">
       <ul class="stats-list">
         <li>
-          <span class="stats-item-icon"><i class="far fa-balance-scale" aria-hidden="true"></i></span>
-          <div>
-            <span class="stats-item-counter">34</span>
-            <span class="stats-subject">Avvocati qualificati</span>
-          </div>
-        </li>
-        <li>
-          <span class="stats-item-icon"><i class="far fa-list-alt" aria-hidden="true"></i></span>
-          <div>
-            <span class="stats-item-counter">170</span>
-            <span class="stats-subject">Cause vinte</span>
-          </div>
-        </li>
-        <li>
-          <span class="stats-item-icon"><i class="far fa-handshake" aria-hidden="true"></i></span>
-          <div>
-            <span class="stats-item-counter">192</span>
-            <span class="stats-subject">Clienti soddisfatti</span>
-          </div>
+          <span class="stats-item-icon"><i class="fas fa-balance-scale" aria-hidden="true"></i></span>
+          <div><span class="cedim-pro-trust__title">Avvocati</span><span class="stats-subject">esperti in responsabilità medica</span></div>
         </li>
         <li>
           <span class="stats-item-icon"><i class="fas fa-user-md" aria-hidden="true"></i></span>
-          <div>
-            <span class="stats-item-counter">21</span>
-            <span class="stats-subject">Medici e Psicologi</span>
-          </div>
+          <div><span class="cedim-pro-trust__title">Medici legali</span><span class="stats-subject">per la valutazione del caso</span></div>
+        </li>
+        <li>
+          <span class="stats-item-icon"><i class="far fa-handshake" aria-hidden="true"></i></span>
+          <div><span class="cedim-pro-trust__title">Psicologi</span><span class="stats-subject">accanto a pazienti e famiglie</span></div>
+        </li>
+        <li>
+          <span class="stats-item-icon"><i class="far fa-comments" aria-hidden="true"></i></span>
+          <div><span class="cedim-pro-trust__title">Primo contatto</span><span class="stats-subject">senza impegno</span></div>
         </li>
       </ul>
     </div>
@@ -255,7 +252,7 @@ $__cedimWaHref = $__cedimWaUrl !== null ? htmlspecialchars($__cedimWaUrl, ENT_QU
         <div class="hero-content aumento-altezza">
           <div class="hero-icon hidden-xs"><i class="fas fa-phone-volume" aria-hidden="true"></i></div>
           <div class="hero-content-inner">
-            <div class="hero-line-1">Chiamaci Subito! Ti seguiremo fino al raggiungimento del Risultato Ottimale</div>
+            <div class="hero-line-1">Chiamaci subito: ti seguiremo in ogni fase</div>
             <?php echo cedim_phone_logo_anchor('hero', true); ?>
             <p class="hero-bottom-cta-row">
               <?php if ($__cedimWaHref !== ''): ?>

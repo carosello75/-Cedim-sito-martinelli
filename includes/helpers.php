@@ -275,8 +275,8 @@ function cedim_phone_logo_anchor(string $variant = 'article', bool $wrap = true)
     }
     $href = htmlspecialchars(cedim_phone_tel_attr(), ENT_QUOTES, 'UTF-8');
     $disp = htmlspecialchars(cedim_phone_display(), ENT_QUOTES, 'UTF-8');
-    $aria = 'Numero Verde CEDIM, ' . $disp . ', servizio gratuito';
-    $alt = 'Numero Verde CEDIM ' . $disp . ', servizio gratuito';
+    $aria = 'Chiama CEDIM al numero ' . $disp;
+    $alt = 'Telefono CEDIM ' . $disp;
     $src = htmlspecialchars(cedim_asset('images/numero-cedim-blu-logo.png'), ENT_QUOTES, 'UTF-8');
     $inner = '<a href="' . $href . '" class="cedim-numero-logo-link cedim-numero-logo-link--' . $variant . '" aria-label="' . htmlspecialchars($aria, ENT_QUOTES, 'UTF-8') . '"><img src="' . $src . '" class="cedim-numero-logo-img cedim-numero-logo-img--' . $variant . '" alt="' . htmlspecialchars($alt, ENT_QUOTES, 'UTF-8') . '" width="1024" height="469" loading="lazy" decoding="async" /></a>';
     if ($wrap) {

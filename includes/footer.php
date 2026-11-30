@@ -24,11 +24,14 @@ $cedimWaHrefF = $cedimWaF !== null ? htmlspecialchars($cedimWaF, ENT_QUOTES, 'UT
           <?php echo cedim_footer_social_list(); ?>
         </div>
         <div>
-          <h3>Iscriviti alla nostra newsletter</h3>
-          <form class="newsletter-form" action="<?php echo cedim_url('newsletter.php'); ?>" method="post">
-            <input type="email" name="email" placeholder="Email" aria-label="Email newsletter" />
-            <button type="submit" aria-label="Iscriviti"><i class="far fa-paper-plane" aria-hidden="true"></i></button>
-          </form>
+          <h3>Servizi</h3>
+          <ul class="cedim-pro-footer-links">
+            <li><a href="<?php echo htmlspecialchars(cedim_sef_url('servizi/malpratica-medica.php'), ENT_QUOTES, 'UTF-8'); ?>">Malpratica medica</a></li>
+            <li><a href="<?php echo htmlspecialchars(cedim_sef_url('servizi/errata-diagnosi.php'), ENT_QUOTES, 'UTF-8'); ?>">Errata diagnosi</a></li>
+            <li><a href="<?php echo htmlspecialchars(cedim_sef_url('servizi/risarcimento-da-trasfusione-sangue-infetto.php'), ENT_QUOTES, 'UTF-8'); ?>">Trasfusioni di sangue infetto</a></li>
+            <li><a href="<?php echo htmlspecialchars(cedim_sef_url('domande-frequenti-f-a-q.php'), ENT_QUOTES, 'UTF-8'); ?>">Domande frequenti</a></li>
+            <li><a href="<?php echo htmlspecialchars(cedim_sef_url('contatti-legacy/contatti.php'), ENT_QUOTES, 'UTF-8'); ?>">Contatti</a></li>
+          </ul>
         </div>
         <div>
           <?php echo cedim_asor_partner_block('footer'); ?>
@@ -38,9 +41,9 @@ $cedimWaHrefF = $cedimWaF !== null ? htmlspecialchars($cedimWaF, ENT_QUOTES, 'UT
     <section class="t3-copyright text-center">
       <div class="container">
         <h2>CEDIM</h2>
-        <p>©2010-2020. Tutti i diritti riservati.<br />C.F. e P.IVA 90048000666</p>
+        <p>©2010–<?php echo date('Y'); ?> Associazione CEDIM. Tutti i diritti riservati.<br />C.F. e P.IVA 90048000666</p>
         <p>Via Romeo Romei, 27, 00136 Roma RM - ITALY</p>
-        <p>Numero verde: <?php echo $cedimTelLabelF; ?></p>
+        <p>Telefono: <a href="<?php echo $cedimTelHrefF; ?>"><?php echo $cedimTelLabelF; ?></a></p>
         <p class="fine-print">
           Immagini e video sono reperiti sul Web e appartengono ai rispettivi proprietari. Non sempre è stato possibile risalire alle fonti. Per ogni violazione di crediti o copyright CEDIM è disponibile rimuovere i contenuti. Potete usare il modulo contatti.
         </p>
@@ -62,12 +65,13 @@ $cedimWaHrefF = $cedimWaF !== null ? htmlspecialchars($cedimWaF, ENT_QUOTES, 'UT
   </div>
 
   <div class="cedim-float-ctas" aria-label="Contatto rapido">
-    <a href="<?php echo $cedimTelHrefF; ?>" class="cedim-call-fixed" aria-label="Chiama il numero verde CEDIM" title="Chiama ora"><i class="fas fa-phone" aria-hidden="true"></i></a>
+    <a href="<?php echo $cedimTelHrefF; ?>" class="cedim-call-fixed" aria-label="Chiama CEDIM" title="Chiama ora"><i class="fas fa-phone" aria-hidden="true"></i></a>
     <?php if ($cedimWaHrefF !== ''): ?>
     <a href="<?php echo $cedimWaHrefF; ?>" class="cedim-wa-fixed" rel="noopener noreferrer" target="_blank" aria-label="Scrivici su WhatsApp" title="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
     <?php endif; ?>
   </div>
 
+  <?php require __DIR__ . '/cedim-pro-cta.php'; ?>
   <script>window.CEDIM_BASE = "<?php echo htmlspecialchars(defined('CEDIM_BASE') ? (string) CEDIM_BASE : '', ENT_QUOTES, 'UTF-8'); ?>";</script>
   <script src="<?php echo htmlspecialchars(cedim_asset_versioned('js/main.js'), ENT_QUOTES, 'UTF-8'); ?>"></script>
   <script src="<?php echo htmlspecialchars(cedim_asset_versioned('js/cedim-animations.js'), ENT_QUOTES, 'UTF-8'); ?>"></script>

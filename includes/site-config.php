@@ -57,5 +57,5 @@ if (!defined('CEDIM_PUBLIC_LINK_EXT')) {
 
 /** Suffisso cache-bust (?v=filemtime-BUILD). Incrementa dopo ogni upload su Aruba. */
 if (!defined('CEDIM_ASSET_BUILD')) {
-    define('CEDIM_ASSET_BUILD', '20260518g');
+    define('CEDIM_ASSET_BUILD', '20261130pro');
 }
