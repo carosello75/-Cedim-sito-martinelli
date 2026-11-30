@@ -1,0 +1,30 @@
+/**
+ * Colori e tema CEDIM — modifica qui per cambiare l’aspetto dell’intero sito.
+ * I valori sono usati in tutto il CSS tramite var(--nome).
+ */
+:root {
+  --cedim-blue: #3b78a5;
+  --cedim-blue-dark: #225377;
+  --cedim-blue-deep: #03325a;
+  --cedim-gold: #fef172;
+  --cedim-bronze: #c29032;
+  /* Icone lineari / titoli form (riferimento sito ufficiale) */
+  --cedim-icon-line: #b7954b;
+  --cedim-form-accent: #c2933e;
+  --cedim-back-top-blue: #0066cc;
+  /* Menu hamburger mobile (anello azzurro + riquadro blu + barre bianche) */
+  --nav-toggle-ring: #9dcfee;
+  --nav-toggle-fill: #4a7eb0;
+  /* Desktop: in main.css la topbar usa lo stesso sfondo di #t3-header; fallback se non in media query */
+  --topbar-bg: #4a6d86;
+  /* Barra menu / header: grigio legacy; su #t3-header si usa texture + --header-bar-* */
+  --header-nav-bg: #3f3f3f;
+  --header-bar-bg: #4a6d86;
+  --header-bar-bg-mid: rgba(58, 88, 112, 0.88);
+  --header-nav-active-line: #fef172;
+  --header-overlay-bg: rgba(0, 0, 0, 0.4);
+  --header-inner-topbar-bg: #252525;
+  --header-inner-bar-bg: #171717;
+  --text-dark: #3f3f3f;
+  --footer-bg: #1a1a1a;
+}
